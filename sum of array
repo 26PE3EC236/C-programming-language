@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+  int arr[5];
+     
+     	arr[0]=10;
+     	arr[1]=12;
+     	arr[2]=14;
+     	arr[3]=16;
+     	arr[4]=18;
+    int sum=arr[0]+arr[1]+arr[2]+arr[3]+arr[4];
+     
+     	printf("%d",sum); 
+     	return 0;	
+}
